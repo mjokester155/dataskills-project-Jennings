@@ -61,6 +61,6 @@ Problems in Data
 
 **Backup Plan**
 
-- **Narrower question**. If linking the files becomes too complication, I could focus solely on the visitation, examining how bee visitis change with distance from their nest sites. 
+- **Narrower question**. If linking the files becomes too complicated, I could focus solely on the visitation, examining how bee visitis change with distance from their nest sites. 
 
 - **Alternative question with the same dataset**. I could compare how plant size relates to seed yield in commodity versus hybrid seed canolda, using the two plant files.
