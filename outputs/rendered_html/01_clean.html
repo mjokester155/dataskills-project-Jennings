@@ -7802,7 +7802,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="01-Clean">01 Clean<a class="anchor-link" href="#01-Clean">¶</a></h1><p>Purpose: Fixes data problems without changing what a row represents.</p>
+<h1 id="01-Clean">01 Clean<a class="anchor-link" href="#01-Clean">¶</a></h1><p><strong>Purpose:</strong> Fix data problems without changing what a row represents: convert dates and times, convert visit counts to visits per minute, remove empty plant records, and add pod set. Missing values are left as NA, not imputed.</p>
+<p>This is the first of three notebooks; its outputs feed the reshaping and joining in notebook 02.</p>
 <ul>
 <li><strong>Inputs:</strong> <code>data/raw/seedVisitation.csv</code>, <code>data/raw/seedPlants.csv</code></li>
 <li><strong>Outputs:</strong> <code>data/processed/canol_01_clean_visitation.csv</code>, <code>data/processed/canol_01_clean_plant.csv</code></li>
