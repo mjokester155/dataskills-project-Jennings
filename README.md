@@ -4,7 +4,7 @@ Abstract: Using bee visitation, pollen, and yield data from hybrid seed canola f
 
 Author Information:
 - Author: Malia Jennings
-- Institution: University of - Illinois Urbana-Champaign
+- Institution: University of Illinois Urbana-Champaign
 - Contact: mdj@illinois.edu 
 
 ---
